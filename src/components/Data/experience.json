@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "E-commerce Website",
+    "description": "Built a full-stack e-commerce app with cart, payment, and product filtering.",
+    "techStack": ["React", "Node.js", "MongoDB"],
+    "icon": "FaShoppingCart"
+  },
+  {
+    "id": 2,
+    "title": "Portfolio Website",
+    "description": "Created a personal portfolio with projects and contact form.",
+    "techStack": ["HTML", "CSS", "JavaScript", "React"],
+    "icon": "FaUser"
+  }
+]
